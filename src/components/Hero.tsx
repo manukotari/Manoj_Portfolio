@@ -9,25 +9,29 @@ export default function Hero() {
   return (
     <section className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-50 to-white dark:from-slate-900 dark:to-slate-800 px-4">
       <div className="max-w-6xl mx-auto text-center animate-fadeIn">
-        {/* Profile Image Placeholder */}
-        <div className="w-32 h-32 mx-auto mb-8 rounded-full bg-gradient-to-r from-primary to-blue-600 flex items-center justify-center shadow-lg">
-          <span className="text-5xl">👨‍💻</span>
+        {/* Profile Image */}
+        <div className="w-40 h-40 mx-auto mb-8 rounded-full overflow-hidden border-4 border-primary shadow-lg hover:shadow-xl transition">
+          <img 
+            src="/profile.jpg" 
+            alt="Manoj Kumar V" 
+            className="w-full h-full object-cover"
+          />
         </div>
 
         {/* Main Heading */}
         <h1 className="text-5xl md:text-7xl font-bold text-slate-900 dark:text-white mb-4">
-          Hi, I'm <span className="text-primary">Manoj</span>
+          Hi, I'm <span className="text-primary">Manoj Kumar V</span>
         </h1>
 
         {/* Subtitle */}
         <p className="text-xl md:text-2xl text-slate-600 dark:text-slate-300 mb-8">
-          Full Stack Developer | React Specialist | UI/UX Enthusiast
+          MCA Graduate | Cloud Enthusiast | Software Engineer
         </p>
 
         {/* Description */}
         <p className="text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto mb-12">
-          I build modern, responsive web applications with React and TypeScript. 
-          Passionate about creating exceptional user experiences and solving complex problems.
+          Building scalable cloud-focused solutions with Java, React, and AWS. 
+          Driven by curiosity to learn, deliver value, and drive continuous growth through technology.
         </p>
 
         {/* CTA Buttons */}
@@ -50,7 +54,7 @@ export default function Hero() {
         {/* Social Links */}
         <div className="flex justify-center gap-6">
           <a
-            href="https://github.com"
+            href="https://github.com/manukotari"
             target="_blank"
             rel="noopener noreferrer"
             className="p-3 bg-slate-100 dark:bg-slate-800 rounded-full hover:bg-primary hover:text-white dark:hover:bg-blue-600 transition"
@@ -59,7 +63,7 @@ export default function Hero() {
             <FiGithub className="w-6 h-6" />
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://linkedin.com/in/manukotari"
             target="_blank"
             rel="noopener noreferrer"
             className="p-3 bg-slate-100 dark:bg-slate-800 rounded-full hover:bg-primary hover:text-white dark:hover:bg-blue-600 transition"
@@ -68,7 +72,7 @@ export default function Hero() {
             <FiLinkedin className="w-6 h-6" />
           </a>
           <a
-            href="mailto:your.email@example.com"
+            href="mailto:manojkumarkumar01189@gmail.com"
             className="p-3 bg-slate-100 dark:bg-slate-800 rounded-full hover:bg-primary hover:text-white dark:hover:bg-blue-600 transition"
             aria-label="Email"
           >

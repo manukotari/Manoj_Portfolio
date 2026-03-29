@@ -11,36 +11,27 @@ interface ExperienceItem {
 export default function Experience() {
   const experience: ExperienceItem[] = [
     {
-      title: 'Senior React Developer',
-      company: 'Tech Company Name',
-      period: '2023 - Present',
+      title: 'AI/ML Intern',
+      company: 'Empathy Technologies',
+      period: 'Aug 29, 2025 - Nov 3, 2025',
       location: 'Remote',
       description: [
-        'Led development of customer-facing applications using React and TypeScript',
-        'Improved application performance by 40% through code optimization',
-        'Mentored junior developers and conducted code reviews'
+        'Built workflow automation using N8N and APIs',
+        'Worked on data handling and automation pipelines to improve operational efficiency',
+        'Contributed to Pranexity web development project using React and TypeScript',
+        'Collaborated with design and backend teams in Agile environment'
       ]
     },
     {
-      title: 'React Developer',
-      company: 'Previous Company Name',
-      period: '2021 - 2023',
-      location: 'City, Country',
+      title: 'Web Developer Intern',
+      company: 'Surana Internship Program',
+      period: 'Sep 2024 - Jan 2025',
+      location: 'Bengaluru, India',
       description: [
-        'Built responsive web applications using React and Tailwind CSS',
-        'Collaborated with UI/UX teams to implement designs',
-        'Managed state using Redux and Context API'
-      ]
-    },
-    {
-      title: 'Junior Developer',
-      company: 'Startup Company Name',
-      period: '2020 - 2021',
-      location: 'City, Country',
-      description: [
-        'Learned web development fundamentals and best practices',
-        'Fixed bugs and implemented new features',
-        'Participated in daily stand-ups and sprint planning'
+        'Enhanced Alumni Association Web Application using HTML, CSS, and JavaScript',
+        'Boosted mobile usability by 35% through responsive design improvements',
+        'Applied cross-browser testing, debugging, and Git for stability',
+        'Ensured smooth deployment and maintained code quality'
       ]
     }
   ]

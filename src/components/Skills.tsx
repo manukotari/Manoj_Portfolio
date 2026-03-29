@@ -9,19 +9,19 @@ interface SkillCategory {
 export default function Skills() {
   const skills: SkillCategory[] = [
     {
-      title: 'Frontend',
+      title: 'Programming',
       icon: FiCode,
-      skills: ['React', 'TypeScript', 'Tailwind CSS', 'JavaScript', 'HTML/CSS', 'Next.js', 'Redux']
+      skills: ['Java', 'JavaScript', 'React.js', 'PHP', 'TypeScript', 'OOPS', 'DSA']
     },
     {
-      title: 'Backend',
+      title: 'Cloud & DevOps',
       icon: FiDatabase,
-      skills: ['Node.js', 'Express.js', 'MongoDB', 'PostgreSQL', 'REST APIs', 'Authentication']
+      skills: ['AWS (EC2, S3, VPC, RDS)', 'Docker', 'Linux', 'Git & GitHub', 'CI/CD', 'Spring Boot']
     },
     {
-      title: 'Tools & Deployment',
+      title: 'Tools & Databases',
       icon: FiTool,
-      skills: ['Git & GitHub', 'Docker', 'Vercel', 'AWS', 'Firebase', 'CI/CD', 'npm/Yarn']
+      skills: ['MySQL', 'PostgreSQL', 'Postman', 'Jira', 'Eclipse', 'VS Code', 'Selenium']
     }
   ]
 
@@ -74,11 +74,11 @@ export default function Skills() {
           <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-8">Proficiency</h3>
           <div className="space-y-6">
             {[
-              { label: 'React', value: 95 },
-              { label: 'TypeScript', value: 90 },
-              { label: 'JavaScript', value: 92 },
-              { label: 'CSS/Tailwind', value: 88 },
-              { label: 'Node.js', value: 85 }
+              { label: 'Java', value: 85 },
+              { label: 'React.js', value: 88 },
+              { label: 'JavaScript', value: 85 },
+              { label: 'AWS', value: 80 },
+              { label: 'Spring Boot', value: 82 }
             ].map((item, idx) => (
               <div key={idx}>
                 <div className="flex justify-between mb-2">

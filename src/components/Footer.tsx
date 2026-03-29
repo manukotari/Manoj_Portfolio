@@ -14,9 +14,9 @@ export default function Footer() {
         <div className="grid md:grid-cols-3 gap-8 mb-8 pb-8 border-b border-slate-700">
           {/* Brand */}
           <div>
-            <h3 className="text-2xl font-bold text-primary mb-2">Manoj</h3>
+            <h3 className="text-2xl font-bold text-primary mb-2">Manoj Kumar V</h3>
             <p className="text-slate-400">
-              Full Stack Developer | Building amazing web experiences
+              MCA Graduate | Cloud Enthusiast | Building scalable solutions
             </p>
           </div>
 
@@ -42,7 +42,7 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4">Follow Me</h4>
             <div className="flex gap-4">
               <a
-                href="https://github.com"
+                href="https://github.com/manukotari"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="P-2 bg-slate-700 hover:bg-primary rounded-full transition"
@@ -51,7 +51,7 @@ export default function Footer() {
                 <FiGithub className="w-5 h-5" />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://linkedin.com/in/manukotari"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="P-2 bg-slate-700 hover:bg-primary rounded-full transition"
@@ -60,11 +60,11 @@ export default function Footer() {
                 <FiLinkedin className="w-5 h-5" />
               </a>
               <a
-                href="https://twitter.com"
+                href="mailto:manojkumarkumar01189@gmail.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="P-2 bg-slate-700 hover:bg-primary rounded-full transition"
-                aria-label="Twitter"
+                aria-label="Email"
               >
                 <FiTwitter className="w-5 h-5" />
               </a>
@@ -75,7 +75,7 @@ export default function Footer() {
         {/* Bottom Footer */}
         <div className="flex flex-col md:flex-row justify-between items-center">
           <p className="text-slate-400 text-sm">
-            &copy; {currentYear} Manoj. All rights reserved.
+            &copy; {currentYear} Manoj Kumar V. All rights reserved.
           </p>
 
           <button

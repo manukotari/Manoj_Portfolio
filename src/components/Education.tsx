@@ -11,18 +11,18 @@ interface EducationItem {
 export default function Education() {
   const education: EducationItem[] = [
     {
-      degree: 'Bachelor of Technology',
-      institution: 'Your University Name',
-      year: '2020 - 2024',
-      details: 'Computer Science & Engineering',
-      location: 'City, Country'
+      degree: 'Masters of Computer Applications (MCA)',
+      institution: 'Surana College, Kengeri',
+      year: '2023 - 2025',
+      details: 'Cloud Computing Specialization | CGPA: 7.21',
+      location: 'Bengaluru, India'
     },
     {
-      degree: 'High School Diploma',
-      institution: 'Your High School Name',
-      year: '2018 - 2020',
-      details: 'Science Stream',
-      location: 'City, Country'
+      degree: 'Bachelor of Computer Applications (BCA)',
+      institution: 'Bhandarkar\'s Arts & Science College',
+      year: '2020 - 2023',
+      details: 'CGPA: 7.77',
+      location: 'Kundapur, India'
     }
   ]
 

@@ -60,10 +60,10 @@ export default function Contact() {
                 <div>
                   <h4 className="text-lg font-semibold text-slate-900 dark:text-white">Email</h4>
                   <a
-                    href="mailto:your.email@example.com"
+                    href="mailto:manojkumarkumar01189@gmail.com"
                     className="text-slate-600 dark:text-slate-300 hover:text-primary transition"
                   >
-                    your.email@example.com
+                    manojkumarkumar01189@gmail.com
                   </a>
                 </div>
               </div>
@@ -78,10 +78,10 @@ export default function Contact() {
                 <div>
                   <h4 className="text-lg font-semibold text-slate-900 dark:text-white">Phone</h4>
                   <a
-                    href="tel:+1234567890"
+                    href="tel:+919449588413"
                     className="text-slate-600 dark:text-slate-300 hover:text-primary transition"
                   >
-                    +1 (234) 567-890
+                    +91 9449588413
                   </a>
                 </div>
               </div>
@@ -96,7 +96,7 @@ export default function Contact() {
                 <div>
                   <h4 className="text-lg font-semibold text-slate-900 dark:text-white">Location</h4>
                   <p className="text-slate-600 dark:text-slate-300">
-                    Your City, Country
+                    Bengaluru, India
                   </p>
                 </div>
               </div>
@@ -109,9 +109,9 @@ export default function Contact() {
               </h4>
               <div className="flex gap-4">
                 {[
-                  { name: 'GitHub', url: 'https://github.com' },
-                  { name: 'LinkedIn', url: 'https://linkedin.com' },
-                  { name: 'Twitter', url: 'https://twitter.com' }
+                  { name: 'GitHub', url: 'https://github.com/manukotari' },
+                  { name: 'LinkedIn', url: 'https://linkedin.com/in/manukotari' },
+                  { name: 'Email', url: 'mailto:manojkumarkumar01189@gmail.com' }
                 ].map((social, idx) => (
                   <a
                     key={idx}

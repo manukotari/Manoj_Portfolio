@@ -12,52 +12,52 @@ interface Project {
 export default function Projects() {
   const projects: Project[] = [
     {
-      title: 'E-Commerce Platform',
-      description: 'A full-featured e-commerce platform with product catalog, shopping cart, and payment integration.',
-      technologies: ['React', 'TypeScript', 'Node.js', 'MongoDB', 'Stripe'],
-      liveLink: 'https://example.com',
-      githubLink: 'https://github.com',
-      image: '🛒'
-    },
-    {
-      title: 'Task Management App',
-      description: 'A collaborative task management application with real-time updates and drag-and-drop functionality.',
-      technologies: ['React', 'Firebase', 'Tailwind CSS', 'Redux'],
-      liveLink: 'https://example.com',
-      githubLink: 'https://github.com',
+      title: 'Secure Task Management System',
+      description: 'A Spring Boot project leveraging OOP principles with JWT-based authentication and Google OAuth 2.0 integration for secure task management.',
+      technologies: ['Java', 'Spring Boot', 'JWT', 'MySQL', 'REST APIs'],
+      liveLink: 'https://github.com/manukotari',
+      githubLink: 'https://github.com/manukotari',
       image: '✓'
     },
     {
-      title: 'Weather Dashboard',
-      description: 'A responsive weather application displaying real-time weather data with beautiful UI and animations.',
-      technologies: ['React', 'TypeScript', 'API Integration', 'Tailwind CSS'],
-      liveLink: 'https://example.com',
-      githubLink: 'https://github.com',
-      image: '🌤️'
+      title: 'Fest Attendance System',
+      description: 'QR code-based attendance tracking application with real-time duration monitoring. Responsive React interface for seamless mobile and desktop scanning.',
+      technologies: ['React.js', 'QR Code', 'Real-time', 'Database'],
+      liveLink: 'https://github.com/manukotari',
+      githubLink: 'https://github.com/manukotari',
+      image: '📱'
     },
     {
-      title: 'Blog Platform',
-      description: 'A modern blogging platform with markdown support, comments, and user authentication.',
-      technologies: ['Next.js', 'PostgreSQL', 'TypeScript', 'Tailwind CSS'],
+      title: 'Alumni Association Web App',
+      description: 'Enhanced web application built during internship using vanilla JavaScript and CSS, improving mobile usability by 35% through responsive design.',
+      technologies: ['HTML', 'CSS', 'JavaScript', 'Responsive Design'],
       liveLink: 'https://example.com',
-      githubLink: 'https://github.com',
-      image: '📝'
+      githubLink: 'https://github.com/manukotari',
+      image: '🎓'
     },
     {
-      title: 'Social Chat Application',
-      description: 'Real-time messaging application with user profiles, group chats, and file sharing capabilities.',
-      technologies: ['React', 'Socket.io', 'Node.js', 'MongoDB'],
-      liveLink: 'https://example.com',
-      githubLink: 'https://github.com',
-      image: '💬'
+      title: 'Workflow Automation Platform',
+      description: 'Built automation workflows using N8N with API integrations. Improved operational efficiency through data handling and automation pipelines.',
+      technologies: ['N8N', 'APIs', 'Automation', 'Workflow'],
+      liveLink: 'https://github.com/manukotari',
+      githubLink: 'https://github.com/manukotari',
+      image: '⚙️'
     },
     {
-      title: 'Fitness Tracker',
-      description: 'A fitness tracking app with workout logging, progress visualization, and goal setting features.',
-      technologies: ['React', 'Chart.js', 'Firebase', 'Mobile-responsive'],
-      liveLink: 'https://example.com',
-      githubLink: 'https://github.com',
-      image: '💪'
+      title: 'Pranexity Project',
+      description: 'Web development and deployment project using React and TypeScript. Collaborated with design and backend teams in Agile environment.',
+      technologies: ['React', 'TypeScript', 'Agile', 'Full Stack'],
+      liveLink: 'https://github.com/manukotari',
+      githubLink: 'https://github.com/manukotari',
+      image: '🚀'
+    },
+    {
+      title: 'Cloud Learning Portfolio',
+      description: 'Personal portfolio project showcasing cloud computing skills, web development expertise, and cloud-native application deployment on AWS.',
+      technologies: ['React', 'TypeScript', 'AWS', 'Vite'],
+      liveLink: 'https://portfolio.example.com',
+      githubLink: 'https://github.com/manukotari',
+      image: '☁️'
     }
   ]
 
