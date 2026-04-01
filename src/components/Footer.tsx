@@ -51,7 +51,7 @@ export default function Footer() {
                 <FiGithub className="w-5 h-5" />
               </a>
               <a
-                href="https://linkedin.com/in/manukotari"
+                href="https://linkedin.com/in/manukotari/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="P-2 bg-slate-700 hover:bg-primary rounded-full transition"

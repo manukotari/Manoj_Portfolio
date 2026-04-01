@@ -52,7 +52,7 @@ export default function About() {
                 <span className="font-semibold text-primary">Phone:</span> +91 9449588413
               </p>
               <p className="text-slate-700 dark:text-slate-200">
-                <span className="font-semibold text-primary">Status:</span> AI/ML Intern at Empathy Technologies
+                <span className="font-semibold text-primary">Status:</span> Fresher, Seeking Entry level Position
               </p>
             </div>
           </div>
@@ -71,7 +71,7 @@ export default function About() {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-4 w-full">
               <div className="bg-primary/10 dark:bg-blue-900/20 rounded-lg p-4 text-center hover:shadow-lg transition">
-                <div className="text-3xl font-bold text-primary mb-1">2+</div>
+                <div className="text-3xl font-bold text-primary mb-1">4+</div>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">Projects</p>
               </div>
               <div className="bg-primary/10 dark:bg-blue-900/20 rounded-lg p-4 text-center hover:shadow-lg transition">
@@ -79,7 +79,7 @@ export default function About() {
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">Internships</p>
               </div>
               <div className="bg-primary/10 dark:bg-blue-900/20 rounded-lg p-4 text-center hover:shadow-lg transition">
-                <div className="text-3xl font-bold text-primary mb-1">7+</div>
+                <div className="text-3xl font-bold text-primary mb-1">10+</div>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">Certs</p>
               </div>
             </div>

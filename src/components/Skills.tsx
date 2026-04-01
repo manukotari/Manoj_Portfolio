@@ -74,11 +74,11 @@ export default function Skills() {
           <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-8">Proficiency</h3>
           <div className="space-y-6">
             {[
-              { label: 'Java', value: 85 },
-              { label: 'React.js', value: 88 },
-              { label: 'JavaScript', value: 85 },
-              { label: 'AWS', value: 80 },
-              { label: 'Spring Boot', value: 82 }
+              { label: 'Java', value: 80 },
+              { label: 'React.js', value: 80 },
+              { label: 'JavaScript', value: 70 },
+              { label: 'AWS', value: 50 },
+              { label: 'Spring Boot', value: 60 }
             ].map((item, idx) => (
               <div key={idx}>
                 <div className="flex justify-between mb-2">
