@@ -1,17 +1,12 @@
 import { useState } from 'react'
-import { FiMenu, FiX, FiMoon, FiSun } from 'react-icons/fi'
+import { FiMenu, FiX } from 'react-icons/fi'
 
-interface NavigationProps {
-  darkMode: boolean
-  setDarkMode: (value: boolean) => void
-}
-
-export default function Navigation({ darkMode, setDarkMode }: NavigationProps) {
+export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false)
 
   const toggleMenu = () => setIsOpen(!isOpen)
 
-  const navItems = ['About', 'Education', 'Experience', 'Skills', 'Projects', 'Contact']
+  const navItems = ['About', 'Education', 'Experience', 'Certifications', 'Skills', 'Projects', 'Contact']
 
   return (
     <nav className="sticky top-0 z-50 border-b border-white/60 bg-white/75 shadow-[0_12px_40px_rgba(15,23,42,0.08)] backdrop-blur-xl dark:border-white/10 dark:bg-[#070b14]/80 dark:shadow-[0_12px_40px_rgba(0,0,0,0.35)]">
@@ -39,20 +34,6 @@ export default function Navigation({ darkMode, setDarkMode }: NavigationProps) {
 
           {/* Right side buttons */}
           <div className="flex items-center space-x-4">
-            <button
-              onClick={() => setDarkMode(!darkMode)}
-              className="theme-toggle"
-              aria-label={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}
-              title={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}
-              type="button"
-            >
-              <span className="theme-toggle__track">
-                <span className="theme-toggle__thumb">
-                  {darkMode ? <FiSun className="h-4 w-4" /> : <FiMoon className="h-4 w-4" />}
-                </span>
-              </span>
-            </button>
-
             <button
               onClick={toggleMenu}
               className="rounded-lg bg-slate-100 p-2 transition hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 md:hidden"

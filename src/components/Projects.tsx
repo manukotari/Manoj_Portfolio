@@ -1,5 +1,4 @@
 import {
-  FiCloud,
   FiExternalLink,
   FiGithub,
   FiLayers,
@@ -22,53 +21,54 @@ interface Project {
 export default function Projects() {
   const projects: Project[] = [
     {
+      title: 'PuttyFly — AI Job Search Automation Agent',
+      description: 'Currently building a self-hosted automation agent that fetches job listings via REST APIs, scores and ranks them using Groq LLM, and delivers personalized results through Gmail digest and Telegram.',
+      technologies: ['JavaScript', 'N8N', 'Groq API', 'Docker'],
+      liveLink: '#',
+      githubLink: '#',
+      icon: FiMonitor
+    },
+    {
       title: 'Secure Task Management System',
       description: 'A Spring Boot project leveraging OOP principles with JWT-based authentication and Google OAuth 2.0 integration for secure task management.',
       technologies: ['Java', 'Spring Boot', 'JWT', 'MySQL', 'REST APIs'],
-      liveLink: 'https://github.com/manukotari',
-      githubLink: 'https://github.com/manukotari',
+      liveLink: '#',
+      githubLink: '#',
       icon: FiShield
     },
     {
       title: 'Fest Attendance System',
       description: 'QR code-based attendance tracking application with real-time duration monitoring. Responsive React interface for seamless mobile and desktop scanning.',
       technologies: ['React.js', 'QR Code', 'Real-time', 'Database'],
-      liveLink: 'https://github.com/manukotari',
-      githubLink: 'https://github.com/manukotari',
+      liveLink: '#',
+      githubLink: '#',
       icon: FiSmartphone
     },
     {
       title: 'Alumni Association Web App',
       description: 'Enhanced web application built during internship using vanilla JavaScript and CSS, improving mobile usability by 35% through responsive design.',
       technologies: ['HTML', 'CSS', 'JavaScript', 'Responsive Design'],
-      liveLink: 'https://example.com',
-      githubLink: 'https://github.com/manukotari',
+      liveLink: '',
+      githubLink: '#',
       icon: FiMonitor
     },
     {
       title: 'Workflow Automation Platform',
       description: 'Built automation workflows using N8N with API integrations. Improved operational efficiency through data handling and automation pipelines.',
       technologies: ['N8N', 'APIs', 'Automation', 'Workflow'],
-      liveLink: 'https://github.com/manukotari',
-      githubLink: 'https://github.com/manukotari',
+      liveLink: '#',
+      githubLink: '#',
       icon: FiSettings
     },
     {
       title: 'Pranexity Project',
       description: 'Web development and deployment project using React and TypeScript. Collaborated with design and backend teams in Agile environment.',
       technologies: ['React', 'TypeScript', 'Agile', 'Full Stack'],
-      liveLink: 'https://github.com/manukotari',
-      githubLink: 'https://github.com/manukotari',
+      liveLink: '#',
+      githubLink: '#',
       icon: FiLayers
-    },
-    {
-      title: 'Cloud Learning Portfolio',
-      description: 'Personal portfolio project showcasing cloud computing skills, web development expertise, and cloud-native application deployment on AWS.',
-      technologies: ['React', 'TypeScript', 'AWS', 'Vite'],
-      liveLink: 'https://portfolio.example.com',
-      githubLink: 'https://github.com/manukotari',
-      icon: FiCloud
     }
+    
   ]
 
   return (
