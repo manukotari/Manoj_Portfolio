@@ -14,7 +14,7 @@ export default function Navigation({ darkMode, setDarkMode }: NavigationProps) {
   const navItems = ['About', 'Education', 'Experience', 'Skills', 'Projects', 'Contact']
 
   return (
-    <nav className="sticky top-0 z-50 bg-white dark:bg-slate-900 shadow-md">
+    <nav className="sticky top-0 z-50 border-b border-white/60 bg-white/75 shadow-[0_12px_40px_rgba(15,23,42,0.08)] backdrop-blur-xl dark:border-white/10 dark:bg-[#070b14]/80 dark:shadow-[0_12px_40px_rgba(0,0,0,0.35)]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
@@ -41,15 +41,23 @@ export default function Navigation({ darkMode, setDarkMode }: NavigationProps) {
           <div className="flex items-center space-x-4">
             <button
               onClick={() => setDarkMode(!darkMode)}
-              className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition"
-              aria-label="Toggle dark mode"
+              className="theme-toggle"
+              aria-label={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}
+              title={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}
+              type="button"
             >
-              {darkMode ? <FiSun className="w-5 h-5" /> : <FiMoon className="w-5 h-5" />}
+              <span className="theme-toggle__track">
+                <span className="theme-toggle__thumb">
+                  {darkMode ? <FiSun className="h-4 w-4" /> : <FiMoon className="h-4 w-4" />}
+                </span>
+              </span>
             </button>
 
             <button
               onClick={toggleMenu}
-              className="md:hidden p-2 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition"
+              className="rounded-lg bg-slate-100 p-2 transition hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 md:hidden"
+              aria-label="Toggle navigation menu"
+              type="button"
             >
               {isOpen ? <FiX className="w-6 h-6" /> : <FiMenu className="w-6 h-6" />}
             </button>

@@ -7,10 +7,17 @@ export default function Hero() {
   }
 
   return (
-    <section className="min-h-screen flex items-center justify-center bg-gradient-to-b from-blue-50 to-white dark:from-slate-900 dark:to-slate-800 px-4">
-      <div className="max-w-6xl mx-auto text-center animate-fadeIn">
+    <section className="hero-stage relative flex min-h-screen items-center justify-center overflow-hidden px-4 py-24">
+      <div className="scene-grid" aria-hidden="true"></div>
+      <div className="orbital-stack" aria-hidden="true">
+        <span className="depth-cube depth-cube--one"></span>
+        <span className="depth-cube depth-cube--two"></span>
+        <span className="depth-ring"></span>
+      </div>
+
+      <div className="relative z-10 mx-auto max-w-6xl animate-fadeIn text-center">
         {/* Profile Image */}
-        <div className="w-40 h-40 mx-auto mb-8 rounded-full overflow-hidden border-4 border-primary shadow-lg hover:shadow-xl transition">
+        <div className="avatar-3d mx-auto mb-8 h-40 w-40 overflow-hidden rounded-full border-4 border-white/80 shadow-2xl transition dark:border-white/20">
           <img 
             src="/profile.jpg" 
             alt="Manoj Kumar V" 
@@ -24,7 +31,7 @@ export default function Hero() {
         </h1>
 
         {/* Subtitle */}
-        <p className="text-xl md:text-2xl text-slate-600 dark:text-slate-300 mb-8">
+        <p className="mb-8 text-xl text-slate-600 dark:text-slate-300 md:text-2xl">
           MCA Graduate | Cloud Enthusiast | Software Engineer
         </p>
 
@@ -35,17 +42,17 @@ export default function Hero() {
         </p>
 
         {/* CTA Buttons */}
-        <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
+        <div className="mb-16 flex flex-col justify-center gap-4 sm:flex-row">
           <button
             onClick={handleScrollToContact}
-            className="group px-8 py-3 bg-primary text-white rounded-lg font-semibold hover:bg-blue-600 transition flex items-center justify-center gap-2"
+            className="group flex items-center justify-center gap-2 rounded-lg bg-primary px-8 py-3 font-semibold text-white shadow-[0_18px_35px_rgba(59,130,246,0.35)] transition hover:-translate-y-1 hover:bg-blue-600"
           >
             Get In Touch
             <FiArrowRight className="group-hover:translate-x-1 transition-transform" />
           </button>
           <a
             href="#projects"
-            className="px-8 py-3 border-2 border-primary text-primary dark:text-blue-400 dark:border-blue-400 rounded-lg font-semibold hover:bg-primary hover:text-white dark:hover:bg-blue-400 dark:hover:text-slate-900 transition"
+            className="rounded-lg border-2 border-primary px-8 py-3 font-semibold text-primary transition hover:-translate-y-1 hover:bg-primary hover:text-white dark:border-blue-400 dark:text-blue-400 dark:hover:bg-blue-400 dark:hover:text-slate-900"
           >
             View My Work
           </a>
@@ -57,7 +64,7 @@ export default function Hero() {
             href="https://github.com/manukotari"
             target="_blank"
             rel="noopener noreferrer"
-            className="p-3 bg-slate-100 dark:bg-slate-800 rounded-full hover:bg-primary hover:text-white dark:hover:bg-blue-600 transition"
+            className="social-orbit"
             aria-label="GitHub"
           >
             <FiGithub className="w-6 h-6" />
@@ -66,14 +73,14 @@ export default function Hero() {
             href="https://linkedin.com/in/manukotari"
             target="_blank"
             rel="noopener noreferrer"
-            className="p-3 bg-slate-100 dark:bg-slate-800 rounded-full hover:bg-primary hover:text-white dark:hover:bg-blue-600 transition"
+            className="social-orbit"
             aria-label="LinkedIn"
           >
             <FiLinkedin className="w-6 h-6" />
           </a>
           <a
             href="mailto:manojkumarkumar01189@gmail.com"
-            className="p-3 bg-slate-100 dark:bg-slate-800 rounded-full hover:bg-primary hover:text-white dark:hover:bg-blue-600 transition"
+            className="social-orbit"
             aria-label="Email"
           >
             <FiMail className="w-6 h-6" />

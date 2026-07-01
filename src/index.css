@@ -6,6 +6,242 @@
   scroll-behavior: smooth;
 }
 
+html {
+  background: #f8fafc;
+}
+
 body {
-  @apply bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 transition-colors;
+  @apply bg-slate-50 text-slate-900 antialiased transition-colors dark:bg-[#070b14] dark:text-slate-100;
+}
+
+@layer components {
+  .hero-stage {
+    background:
+      radial-gradient(circle at 20% 18%, rgba(20, 184, 166, 0.22), transparent 28%),
+      radial-gradient(circle at 78% 16%, rgba(245, 158, 11, 0.22), transparent 26%),
+      linear-gradient(145deg, #eff6ff 0%, #ffffff 50%, #f8fafc 100%);
+    perspective: 1200px;
+  }
+
+  .dark .hero-stage {
+    background:
+      radial-gradient(circle at 18% 20%, rgba(45, 212, 191, 0.16), transparent 28%),
+      radial-gradient(circle at 78% 18%, rgba(245, 158, 11, 0.16), transparent 26%),
+      linear-gradient(145deg, #070b14 0%, #101827 52%, #070b14 100%);
+  }
+
+  .scene-grid {
+    position: absolute;
+    inset: auto -10% -14% -10%;
+    height: 48%;
+    background-image:
+      linear-gradient(rgba(59, 130, 246, 0.18) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(59, 130, 246, 0.18) 1px, transparent 1px);
+    background-size: 52px 52px;
+    transform: rotateX(66deg) translateY(20px);
+    transform-origin: bottom;
+    mask-image: linear-gradient(to top, black, transparent 78%);
+  }
+
+  .orbital-stack {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    pointer-events: none;
+  }
+
+  .depth-cube,
+  .depth-ring {
+    position: absolute;
+    display: block;
+    transform-style: preserve-3d;
+    filter: drop-shadow(0 26px 38px rgba(15, 23, 42, 0.24));
+  }
+
+  .depth-cube {
+    width: 96px;
+    height: 96px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 8px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.72), rgba(20, 184, 166, 0.48));
+    animation: floatDepth 8s ease-in-out infinite;
+  }
+
+  .depth-cube--one {
+    left: 9%;
+    top: 24%;
+    transform: rotateX(58deg) rotateZ(38deg);
+  }
+
+  .depth-cube--two {
+    right: 10%;
+    top: 30%;
+    width: 72px;
+    height: 72px;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.74), rgba(59, 130, 246, 0.46));
+    animation-delay: -3s;
+  }
+
+  .depth-ring {
+    right: 18%;
+    bottom: 24%;
+    width: 156px;
+    height: 156px;
+    border: 18px solid rgba(59, 130, 246, 0.26);
+    border-radius: 999px;
+    transform: rotateX(68deg) rotateZ(-18deg);
+    animation: ringSpin 12s linear infinite;
+  }
+
+  .avatar-3d {
+    transform: rotateX(5deg) rotateY(-10deg) translateZ(32px);
+    box-shadow: 0 28px 48px rgba(37, 99, 235, 0.26), inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+  }
+
+  .social-orbit {
+    @apply rounded-full bg-white/80 p-3 text-slate-800 shadow-[0_14px_28px_rgba(15,23,42,0.14)] transition hover:-translate-y-1 hover:bg-primary hover:text-white dark:bg-slate-800/90 dark:text-slate-100 dark:hover:bg-blue-600;
+  }
+
+  .section-shell {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .section-shell::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(115deg, transparent 0 72%, rgba(59, 130, 246, 0.07) 72% 100%),
+      radial-gradient(circle at 8% 20%, rgba(20, 184, 166, 0.1), transparent 24%);
+  }
+
+  .section-shell > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .perspective-wrap,
+  .grid {
+    perspective: 1100px;
+  }
+
+  .depth-card {
+    transform: translateZ(0);
+    box-shadow: 0 18px 38px rgba(15, 23, 42, 0.09), 0 1px 0 rgba(255, 255, 255, 0.8) inset;
+    transition: transform 280ms ease, box-shadow 280ms ease, border-color 280ms ease;
+  }
+
+  .depth-card:hover {
+    transform: translateY(-8px) rotateX(3deg) rotateY(-3deg);
+    box-shadow: 0 28px 55px rgba(15, 23, 42, 0.16), 0 1px 0 rgba(255, 255, 255, 0.9) inset;
+  }
+
+  .dark .depth-card {
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.28), 0 1px 0 rgba(255, 255, 255, 0.08) inset;
+  }
+
+  .tilt-card {
+    transform: rotateY(-8deg) rotateX(4deg);
+    transform-style: preserve-3d;
+  }
+
+  .tilt-card:hover {
+    transform: rotateY(0deg) rotateX(0deg) translateY(-8px);
+  }
+
+  .project-screen {
+    position: relative;
+    overflow: hidden;
+    background:
+      linear-gradient(135deg, rgba(59, 130, 246, 0.95), rgba(20, 184, 166, 0.82)),
+      radial-gradient(circle at 70% 22%, rgba(245, 158, 11, 0.55), transparent 28%);
+  }
+
+  .project-screen::before {
+    content: '';
+    position: absolute;
+    inset: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    border-radius: 8px;
+    transform: perspective(520px) rotateX(60deg) translateY(18px);
+  }
+
+  .theme-toggle {
+    width: 66px;
+    height: 36px;
+    border-radius: 999px;
+    padding: 3px;
+    background: linear-gradient(145deg, rgba(226, 232, 240, 0.94), rgba(255, 255, 255, 0.95));
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.12), inset 0 0 0 1px rgba(148, 163, 184, 0.25);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+  }
+
+  .theme-toggle:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.16), inset 0 0 0 1px rgba(59, 130, 246, 0.25);
+  }
+
+  .theme-toggle__track {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, rgba(59, 130, 246, 0.16), rgba(245, 158, 11, 0.18));
+  }
+
+  .theme-toggle__thumb {
+    display: grid;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #2563eb;
+    box-shadow: 0 8px 16px rgba(15, 23, 42, 0.18);
+    transition: transform 260ms ease, color 260ms ease, background 260ms ease;
+  }
+
+  .dark .theme-toggle {
+    background: linear-gradient(145deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.95));
+  }
+
+  .dark .theme-toggle__thumb {
+    transform: translateX(30px);
+    background: #f8fafc;
+    color: #f59e0b;
+  }
+
+  @keyframes floatDepth {
+    0%,
+    100% {
+      transform: rotateX(58deg) rotateZ(38deg) translate3d(0, 0, 0);
+    }
+    50% {
+      transform: rotateX(52deg) rotateZ(50deg) translate3d(0, -22px, 42px);
+    }
+  }
+
+  @keyframes ringSpin {
+    from {
+      transform: rotateX(68deg) rotateZ(0deg);
+    }
+    to {
+      transform: rotateX(68deg) rotateZ(360deg);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .depth-cube,
+  .depth-ring {
+    opacity: 0.45;
+    transform: scale(0.72);
+  }
+
+  .scene-grid {
+    height: 36%;
+    background-size: 38px 38px;
+  }
 }

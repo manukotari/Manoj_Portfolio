@@ -1,8 +1,9 @@
 import { FiCode, FiDatabase, FiTool } from 'react-icons/fi'
+import type { ElementType } from 'react'
 
 interface SkillCategory {
   title: string
-  icon: React.ElementType
+  icon: ElementType
   skills: string[]
 }
 
@@ -26,7 +27,7 @@ export default function Skills() {
   ]
 
   return (
-    <section id="skills" className="py-20 bg-slate-50 dark:bg-slate-900 px-4">
+    <section id="skills" className="section-shell bg-slate-50 px-4 py-20 dark:bg-[#070b14]">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
@@ -43,7 +44,7 @@ export default function Skills() {
             return (
               <div
                 key={index}
-                className="bg-white dark:bg-slate-800 p-8 rounded-lg shadow-md hover:shadow-xl transition"
+                className="depth-card rounded-lg bg-white p-8 shadow-md dark:bg-slate-800"
               >
                 {/* Category Header */}
                 <div className="flex items-center gap-3 mb-6">

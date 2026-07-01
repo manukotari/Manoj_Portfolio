@@ -37,45 +37,41 @@ export default function Experience() {
   ]
 
   return (
-    <section id="experience" className="py-20 bg-white dark:bg-slate-800 px-4">
-      <div className="max-w-6xl mx-auto">
-        {/* Section Header */}
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-4">
+    <section id="experience" className="section-shell bg-white px-4 py-20 dark:bg-[#0d1422]">
+      <div className="mx-auto max-w-6xl">
+        <div className="mb-16 text-center">
+          <h2 className="mb-4 text-4xl font-bold text-slate-900 dark:text-white md:text-5xl">
             Experience
           </h2>
-          <div className="w-20 h-1 bg-primary mx-auto"></div>
+          <div className="mx-auto h-1 w-20 bg-primary"></div>
         </div>
 
-        {/* Experience Timeline */}
         <div className="space-y-8">
           {experience.map((exp, index) => (
             <div
               key={index}
-              className="relative pl-8 pb-8 border-l-2 border-primary last:pb-0"
+              className="relative border-l-2 border-primary pb-8 pl-8 last:pb-0"
             >
-              {/* Timeline Dot */}
-              <div className="absolute -left-4 top-0 w-6 h-6 bg-primary rounded-full border-4 border-white dark:border-slate-800"></div>
+              <div className="absolute -left-4 top-0 h-6 w-6 rounded-full border-4 border-white bg-primary dark:border-slate-800"></div>
 
-              {/* Content */}
-              <div className="bg-slate-50 dark:bg-slate-700 p-6 rounded-lg hover:shadow-lg transition">
-                <div className="flex items-start gap-3 mb-3">
-                  <FiBriefcase className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
+              <div className="depth-card rounded-lg bg-slate-50 p-6 dark:bg-slate-700">
+                <div className="mb-3 flex items-start gap-3">
+                  <FiBriefcase className="mt-1 h-6 w-6 flex-shrink-0 text-primary" />
                   <div className="flex-1">
                     <h3 className="text-2xl font-bold text-slate-900 dark:text-white">
                       {exp.title}
                     </h3>
-                    <p className="text-lg text-primary font-semibold">{exp.company}</p>
+                    <p className="text-lg font-semibold text-primary">{exp.company}</p>
                   </div>
                 </div>
 
-                <div className="flex flex-col sm:flex-row gap-4 mb-4 text-slate-600 dark:text-slate-300">
+                <div className="mb-4 flex flex-col gap-4 text-slate-600 dark:text-slate-300 sm:flex-row">
                   <div className="flex items-center gap-2">
-                    <FiCalendar className="w-5 h-5" />
+                    <FiCalendar className="h-5 w-5" />
                     <span>{exp.period}</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <FiMapPin className="w-5 h-5" />
+                    <FiMapPin className="h-5 w-5" />
                     <span>{exp.location}</span>
                   </div>
                 </div>
@@ -83,7 +79,7 @@ export default function Experience() {
                 <ul className="space-y-2">
                   {exp.description.map((desc, idx) => (
                     <li key={idx} className="flex gap-3 text-slate-600 dark:text-slate-300">
-                      <span className="text-primary mt-1">•</span>
+                      <span className="mt-1 text-primary">-</span>
                       <span>{desc}</span>
                     </li>
                   ))}

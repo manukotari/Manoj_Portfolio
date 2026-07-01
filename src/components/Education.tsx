@@ -27,7 +27,7 @@ export default function Education() {
   ]
 
   return (
-    <section id="education" className="py-20 bg-slate-50 dark:bg-slate-900 px-4">
+    <section id="education" className="section-shell bg-slate-50 px-4 py-20 dark:bg-[#070b14]">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
@@ -48,7 +48,7 @@ export default function Education() {
               <div className="absolute -left-4 top-0 w-6 h-6 bg-primary rounded-full border-4 border-white dark:border-slate-900"></div>
 
               {/* Content */}
-              <div className="bg-white dark:bg-slate-800 p-6 rounded-lg hover:shadow-lg transition">
+              <div className="depth-card rounded-lg bg-white p-6 dark:bg-slate-800">
                 <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-2">
                   <h3 className="text-2xl font-bold text-slate-900 dark:text-white">
                     {edu.degree}

@@ -20,7 +20,7 @@ export default function About() {
   ]
 
   return (
-    <section id="about" className="py-20 bg-white dark:bg-slate-800 px-4">
+    <section id="about" className="section-shell bg-white px-4 py-20 dark:bg-[#0d1422]">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
@@ -58,27 +58,27 @@ export default function About() {
           </div>
 
           {/* Right Column - Profile Image & Stats */}
-          <div className="flex flex-col items-center">
+          <div className="perspective-wrap flex flex-col items-center">
             {/* Profile Image */}
             <div className="mb-8 w-full max-w-sm">
               <img 
                 src="/profile.jpg" 
                 alt="Manoj Kumar V" 
-                className="w-full h-auto rounded-lg shadow-lg hover:shadow-xl transition object-cover"
+                className="tilt-card h-auto w-full rounded-lg object-cover shadow-2xl transition"
               />
             </div>
             
             {/* Stats */}
             <div className="grid grid-cols-3 gap-4 w-full">
-              <div className="bg-primary/10 dark:bg-blue-900/20 rounded-lg p-4 text-center hover:shadow-lg transition">
+              <div className="depth-card rounded-lg bg-primary/10 p-4 text-center dark:bg-blue-900/20">
                 <div className="text-3xl font-bold text-primary mb-1">4+</div>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">Projects</p>
               </div>
-              <div className="bg-primary/10 dark:bg-blue-900/20 rounded-lg p-4 text-center hover:shadow-lg transition">
+              <div className="depth-card rounded-lg bg-primary/10 p-4 text-center dark:bg-blue-900/20">
                 <div className="text-3xl font-bold text-primary mb-1">2</div>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">Internships</p>
               </div>
-              <div className="bg-primary/10 dark:bg-blue-900/20 rounded-lg p-4 text-center hover:shadow-lg transition">
+              <div className="depth-card rounded-lg bg-primary/10 p-4 text-center dark:bg-blue-900/20">
                 <div className="text-3xl font-bold text-primary mb-1">10+</div>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">Certs</p>
               </div>
@@ -93,7 +93,7 @@ export default function About() {
             return (
               <div
                 key={index}
-                className="p-8 bg-slate-50 dark:bg-slate-700 rounded-lg hover:shadow-lg transition"
+                className="depth-card rounded-lg bg-slate-50 p-8 dark:bg-slate-700"
               >
                 <IconComponent className="w-12 h-12 text-primary mb-4" />
                 <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-3">

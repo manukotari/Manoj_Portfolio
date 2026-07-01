@@ -28,7 +28,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-20 bg-slate-50 dark:bg-slate-900 px-4">
+    <section id="contact" className="section-shell bg-slate-50 px-4 py-20 dark:bg-[#070b14]">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
@@ -128,7 +128,7 @@ export default function Contact() {
           </div>
 
           {/* Contact Form */}
-          <div className="bg-white dark:bg-slate-800 p-8 rounded-lg shadow-lg">
+          <div className="depth-card rounded-lg bg-white p-8 shadow-lg dark:bg-slate-800">
             <form onSubmit={handleSubmit} className="space-y-6">
               {/* Name */}
               <div>
